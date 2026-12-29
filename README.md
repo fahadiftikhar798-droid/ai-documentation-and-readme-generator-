@@ -18,6 +18,8 @@ subject(parallel and distributed computing)
 - **Backend:** [e.g., Python (FastAPI / Flask) / Node.js]
 - **AI / LLM Integration:** [e.g., Claude API / OpenAI API / Gemini API]
 - **Database (if applicable):** [e.g., MongoDB / SQLite / Firebase]
+- language
+- python 
 
 ## 👨‍💻 Author
 - **Fahad Iftikhar** – BS Software Engineering (7th Semester)
